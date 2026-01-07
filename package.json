@@ -1,0 +1,15 @@
+{
+  "name": "familija",
+  "version": "v1.0",
+  "description": "by Jason",
+  "main": "familija.js",
+  "scripts": {
+    "start": "node familija.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^17.2.3",
+    "install": "^0.13.0",
+    "npm": "^11.7.0"
+  }
+}
